@@ -4,3 +4,4 @@ pillow
 qrcode[pil]
 python-multipart
 rembg[cpu]
+pdf2docx
